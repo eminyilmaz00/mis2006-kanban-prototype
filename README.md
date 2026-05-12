@@ -4,9 +4,10 @@
 This repository contains the working prototype for our Kanban Board application, fulfilling the technical requirements for the first milestone.
 
 ### 👥 Team Members
-* Mehmet Emin YILMAZ - 24351535005 - *Auth & Routing / Firebase Integration*
-* Ayberk Hasan ŞİMŞEK - 23051200050 - *State Management & UI*
-* Alperen GÜNDOĞDU - 22051350182 - *Database Architecture & Setup*
+* Mehmet Emin YILMAZ - 24351535005 - *Auth & Routing / Firebase Integration & Backend*
+* Ayberk Hasan ŞİMŞEK - 23051200050 - *Frontend, Form Validation & Responsive Design*
+* Alperen GÜNDOĞDU - 22051350182 - *Unit Testing & Technical Documentation*
+* Cansu VINNAR  - 22051350150 - *State Management & API Integration*
 
 ### 🚀 Technical Stack
 * [cite_start]**Frontend:** React + Vite [cite: 7, 31]
